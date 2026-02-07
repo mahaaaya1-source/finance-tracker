@@ -1,0 +1,32 @@
+.topbar {
+    border: 2px solid #000;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.topbar__title {
+    font-weight: 700;
+}
+
+.topbar__nav {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.topbar__link {
+    color: #0b57d0;
+    text-decoration: underline;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 0;
+}
+
+.topbar__btn {
+    font: inherit;
+}
+  
